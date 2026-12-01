@@ -1,0 +1,48 @@
+// To find the division of a students using switch case.
+
+#include <stdio.h>
+
+int main()
+{
+    float marks;
+    int num;
+
+    printf("Enter marks: ");
+    scanf("%f", &marks);
+
+    if (marks < 0 || marks > 100)
+    {
+        printf("Invalid marks");
+    }
+    else
+    {
+        num = marks / 10;
+
+        switch(num)
+        {
+            case 10:
+            case 9:
+            case 8:
+                printf("Distinction");
+                break;
+
+            case 7:
+            case 6:
+                printf("First division");
+                break;
+
+            case 5:
+                printf("Second division");
+                break;
+
+            case 4:
+                printf("Third division");
+                break;
+
+            default:
+                printf("Fail");
+        }
+    }
+
+    return 0;
+}
