@@ -1,0 +1,30 @@
+// Number guessing game.
+
+#include <stdio.h>
+
+int main()
+{
+	int num, secret = 45;
+	
+	printf("Enter the number: ");
+	scanf("%d", &num);
+	
+	while (num != secret)
+	{
+		if(num > secret)
+		{
+			printf("Lower\t");
+		}
+		else
+		{
+			printf("Higher\t");
+		}
+		
+		printf("Guess again: ");
+		scanf("%d", &num);
+	}
+	
+	printf("congratulations!");
+	
+	return 0;
+}
