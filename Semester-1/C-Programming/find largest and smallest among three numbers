@@ -1,0 +1,37 @@
+// program to find largest and smallest among three numbers
+
+#include <stdio.h>
+
+int main()
+{
+	float num1, num2, num3, largest, smallest;
+	
+	printf("Enter three numbers: ");
+	scanf("%f %f %f", &num1, &num2, &num3);
+	
+	largest = num1;
+	smallest = num1;
+	
+	if(num2 > num1)
+	{
+		largest = num2;
+	}
+	if(num2 < num1)
+	{
+		smallest = num2;
+	}
+	if(num3 > num1)
+	{
+		largest = num3;
+	}
+	if(num3 < num1)
+	{
+		smallest = num3;
+	}
+	
+	
+	printf("Largest is %.2f\n", largest);
+	printf("Smallest is %.2f", smallest);
+	
+	return 0;
+}
