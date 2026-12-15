@@ -1,0 +1,48 @@
+// enter a operator and two numbers and perform the operation.
+
+#include <stdio.h>
+
+int main()
+{
+	float num1, num2, sum, diff, mul, div;
+	char op;
+	
+	printf("Enter an Operator(+ , - , * , /): ");
+	scanf("%c", &op);
+	
+	printf("Enter Two Numbers: ");
+	scanf("%f %f", &num1, &num2);
+	
+	switch (op)
+	{
+		case '+':
+			{
+				sum = num1 + num2;
+				printf("Ans: %.2f", sum);
+				break;
+			}
+		
+		case '-':
+			{
+				diff = num1 - num2;
+				printf("Ans: %.2f", diff);
+				break;
+			}
+			
+		case '*':
+			{
+				mul = num1 * num2;
+				printf("Ans: %.2f", mul);
+				break;
+			}
+			
+		case '/':
+			{
+				div = num1 / num2;
+				printf("Ans: %.2f", div);
+				break;
+			}
+			
+		return 0;
+	}
+}
