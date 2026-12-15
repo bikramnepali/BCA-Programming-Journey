@@ -1,0 +1,50 @@
+// program to inpute marks in five subjecte and calculate aversge and division using switch case.
+
+#include <stdio.h>
+
+int main()
+{
+	float sub1, sub2, sub3, sub4, sub5, avg;
+	int num;
+	
+	printf("Enter Marks of Five Subject: ");
+	scanf("%f %f %f %f %f", &sub1, &sub2, &sub3, &sub4, &sub5);
+	
+	avg = (sub1 + sub2 + sub3 + sub4 + sub5)/5;
+	num = avg/10;
+	
+	switch (num)
+	{
+		case 10:
+		case 9:
+		case 8:
+			{
+				printf("Distinction");
+				break;
+			}
+		case 7:
+		case 6:
+			{
+				printf("First Division");
+				break;
+			}
+		case 5:
+			{
+				printf("Second Division");
+				break;
+			}
+		case 4:
+			{
+				printf("Third Division");
+				break;
+			}
+		default:
+			{
+				printf("Fail");
+				break;
+			}
+	}
+	
+	return 0;
+	
+}
